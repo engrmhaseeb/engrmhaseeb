@@ -188,7 +188,7 @@ Interested in contributing to projects involving:
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** [Muhammad Haseeb Khan](https://linkedin.com/in/engrmhaseeb)
+- **LinkedIn:** [ Muhammad Haseeb Khan](https://www.linkedin.com/in/muhammad-haseeb-khan-8a13473a6)
 - **GitHub:** [@engrmhaseeb](https://github.com/engrmhaseeb)
 
 ---
