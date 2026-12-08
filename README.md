@@ -160,19 +160,29 @@ I am particularly interested in research that connects theoretical understanding
 
 ## 🎯 Professional & Academic Goals
 
-**Industry**
-- AI Engineer
-- Generative AI Engineer
-- LLM Application Developer
+I am interested in building my career at the intersection of **Artificial Intelligence, Machine Learning, Applied Research, and Engineering**.
+
+**Industry Opportunities**
+- AI Engineer / Applied AI Engineer
 - Machine Learning Engineer
+- Generative AI & LLM Application Developer
 - Applied AI Research Engineer
 
-**Academia**
-- PhD research in Artificial Intelligence and related interdisciplinary areas.
-- Research collaborations in Machine Learning, Deep Learning, and Generative AI.
-- Research and development opportunities in academic and industrial environments.
+**Academic & Research Interests**
+- PhD opportunities in Artificial Intelligence and related interdisciplinary fields.
+- Research collaborations in Machine Learning, Deep Learning, Computer Vision, and Generative AI.
+- Applied research and development in academic and industrial environments.
 
-I welcome opportunities to collaborate on meaningful AI projects, research initiatives, and practical applications of intelligent systems.
+💼 **Open to Work | AI/ML Engineering & Research Opportunities**
+
+Interested in contributing to projects involving:
+- Artificial Intelligence and Machine Learning
+- Deep Learning and Computer Vision
+- Generative AI and Large Language Models (LLMs)
+- Python-based AI application development
+- Research, experimentation, and applied problem-solving
+
+📩 Feel free to connect for professional opportunities, research collaborations, and meaningful technical projects.
 
 ---
 
